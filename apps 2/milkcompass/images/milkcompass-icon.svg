@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="MilkCompass icon">
-  <rect width="256" height="256" rx="58" fill="#A8D5C2"/>
-  <path d="M128 36C128 36 66 106 66 152a62 62 0 0 0 124 0C190 106 128 36 128 36Z" fill="#0F5F66"/>
-  <polygon points="128,92 143,152 113,152" fill="#FFFFFF"/>
-  <polygon points="128,212 143,152 113,152" fill="#A8D5C2"/>
-  <circle cx="128" cy="152" r="6" fill="#0F5F66"/>
-</svg>
